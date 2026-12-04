@@ -3886,3 +3886,81 @@ ExBody2, ResMimic, OmniRetarget, HugWBC, MaskedMimic (NVIDIA), and several 2026 
   code_status: ❌ No Code Found
   one_line: Replaces unobservable base-velocity rewards with commanded acceleration tracking to learn humanoid walking from onboard IMU signals.
   why_it_matters: Targets a practical reward interface for rapid locomotion learning without external motion capture.
+
+## Weekly additions — 2026-12-04
+
+- title: MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions
+  authors: Yuwei Gui; Shuai Yuan; Siyuan Meng; Wenhao Cui; Ruibing Hou; Bingpeng Ma; Shiguang Shan
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05191
+  paper_url: https://arxiv.org/abs/2612.05191
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [motion-generation, motion-tracking, online-execution, text-to-motion, Unitree-G1]
+  robot_platform: Unitree G1
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Coordinates streaming text- or music-conditioned motion generation with continuous whole-body tracking across segment and command boundaries.
+  why_it_matters: Demonstrates uninterrupted minute-scale tracking and responsive command switches on a physical Unitree G1.
+
+- title: Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers
+  authors: Yifei Huang; Yazhao Yang; Zhihui Cai; Xiaolong Wu; Weijia Li; Tianle Shi; Ji Jin; Zihao Liu; Jianzhuang Zhao; Songlin Dong; Xinyuan Chang; Yihong Gong; Dian Shen; Zhiheng Ma
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05294
+  paper_url: https://arxiv.org/abs/2612.05294
+  project_url: https://zero-tracker.github.io/
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [cross-embodiment, motion-tracking, jacobian-transformer, impedance-control, humanoid]
+  robot_platform: 33 simulated commercial humanoids
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: 🌐 Project Page
+  one_line: Uses Jacobian-structured motion--wrench dual-space attention to track motions zero-shot across unseen humanoid embodiments.
+  why_it_matters: Reports cross-platform tracking across 33 commercial humanoids without target-robot rollouts or per-robot PD tuning.
+
+- title: Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control
+  authors: Han Yu; Yubiao Ma
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05318
+  paper_url: https://arxiv.org/abs/2612.05318
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [differentiable-world-model, motion-tracking, first-order-gradients, Unitree-G1]
+  robot_platform: Unitree G1
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Stabilizes differentiable world-model training with capped long-horizon gradients, derivative-aligned critics, and error-aware rollouts.
+  why_it_matters: Targets contact-induced gradient failure modes that limit agile whole-body tracking in learned differentiable simulators.
+
+- title: Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors
+  authors: Gangyang Li; Weitao Zhang; Hongwu Wang; Hongzhe Shi; Chenhao Yu; Zhongyuan Wang; Shaqi Luo
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05666
+  paper_url: https://arxiv.org/abs/2612.05666
+  project_url: https://github.com/BAAI-AETHER/Thor2
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [force-aware-control, motion-force-priors, whole-body-control, sim-to-real, Unitree-G1]
+  robot_platform: Unitree G1
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: 🌐 Project Page
+  one_line: Learns force-aware whole-body control from aligned VR motion and hand-force demonstrations without force sensors at deployment.
+  why_it_matters: Transfers loaded contact-rich tasks from simulation to a G1 and improves a downstream cart-pushing/pulling controller.

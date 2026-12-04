@@ -2010,6 +2010,26 @@ Curated paper list (2022-2026, priority on 2024-2026). Code status verified via 
   one_line: Generates full-body, finger-specific HOI motions and uses them as priors for contact-strategy discovery in a physics digital twin.
   why_it_matters: Connects fine-grained human HOI synthesis to deployed dexterous humanoid manipulation; the official repository currently contains only a coming-soon release notice.
 
+## Weekly additions — 2026-12-04
+
+- title: InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation
+  authors: Yukang Gao; Xingyu Chen; Yi Gu; Hanyang Cao; Yangchen Zhou; Fanghai Zhang; Renjing Xu; Lei Han
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05040
+  paper_url: https://arxiv.org/abs/2612.05040
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: HOI-Motion-Gen
+  task_tags: [human-object-scene-interaction, full-body-motion, diffusion, contact, dataset]
+  uses_real_robot: false
+  uses_humanoid: false
+  uses_simulation: false
+  code_status: ❌ No Code Found
+  one_line: Introduces a 24-hour, 54-scene HOSI dataset and a hierarchical diffusion generator for scene-scale motion and fine hand--object contact.
+  why_it_matters: Directly bridges object transport, navigation, articulated full-body motion, and persistent contact in scene-grounded HOI synthesis.
+
 ## Summary
 
 Total papers: 61. Verified (⭐ Code) repos: ~37. Project pages with no released code (🌐): ~10. Dataset-only releases (📦): 2. Coming soon (⏳): 1. No code found (❌): ~11.

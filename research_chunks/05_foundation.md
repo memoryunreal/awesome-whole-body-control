@@ -1507,6 +1507,27 @@ Code-status legend:
 
 ---
 
+## Weekly additions — 2026-12-04
+
+- title: RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
+  authors: Chenhui Dong; Zhipeng Wang; Haozhe Xu; Wenhao Feng; Yifei Zhao; Yanmin Zhou; Bin He
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.06159
+  paper_url: https://arxiv.org/abs/2612.06159
+  project_url: https://Robo-Mo.github.io
+  code_url: ""
+  dataset_url: ""
+  category: Humanoid-Foundation
+  task_tags: [motion-foundation-model, diffusion, differentiable-world-model, text-to-motion, music-to-motion]
+  robot_platform: humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: 🌐 Project Page
+  one_line: Uses a tracker-guided differentiable world model to steer text- and music-conditioned humanoid motion diffusion toward executable trajectories.
+  why_it_matters: Integrates long-horizon generative motion with physical tracking feedback and reports real-robot validation.
+
 ## Quick stats
 ## Weekly additions — 2026-11-20
 

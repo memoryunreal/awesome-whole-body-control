@@ -5,26 +5,26 @@
 | Chunk | Records | Description |
 |---|---|---|
 | `01_seed.md` | 201 | Seed list from YanjieZe/awesome-humanoid-robot-learning |
-| `02_hoi_motion.md` | 110 | HOI motion generation + object-aware human motion synthesis |
-| `03_wbc_tracking.md` | 208 | Whole-body motion tracking and imitation |
-| `04_loco_manip.md` | 183 | Whole-body control and loco-manipulation |
-| `05_foundation.md` | 86 | Humanoid foundation models and generalist VLAs |
+| `02_hoi_motion.md` | 111 | HOI motion generation + object-aware human motion synthesis |
+| `03_wbc_tracking.md` | 212 | Whole-body motion tracking and imitation |
+| `04_loco_manip.md` | 184 | Whole-body control and loco-manipulation |
+| `05_foundation.md` | 87 | Humanoid foundation models and generalist VLAs |
 | `06_retarget_teleop.md` | 95 | Human-to-humanoid retargeting + teleop |
-| `07_data_bench_s2r.md` | 108 | Datasets, benchmarks, sim-to-real, contact metrics |
+| `07_data_bench_s2r.md` | 109 | Datasets, benchmarks, sim-to-real, contact metrics |
 | `08_loco_anim.md` | 60 | Locomotion + physics-based character animation |
 
-**Total unique papers after deduplication: 852**
+**Total unique papers after deduplication: 860**
 
 ## Per-Category Counts
 
-- Human-Object Interaction Motion Generation: 70
+- Human-Object Interaction Motion Generation: 71
 - Object-Aware Human Motion Synthesis: 27
-- Whole-Body Motion Tracking and Imitation: 253
-- Whole-Body Control and Loco-Manipulation: 177
-- Humanoid Foundation Models and Generalist Policies: 100
+- Whole-Body Motion Tracking and Imitation: 257
+- Whole-Body Control and Loco-Manipulation: 178
+- Humanoid Foundation Models and Generalist Policies: 101
 - Human-to-Humanoid Retargeting: 35
 - Teleoperation and Demonstration Collection: 45
-- Datasets and Benchmarks: 76
+- Datasets and Benchmarks: 77
 - Evaluation Metrics and Contact Modeling: 14
 - Sim-to-Real and Deployment Systems: 26
 - Related Character Animation and Physics-Based Motion Generation: 29
@@ -33,9 +33,9 @@
 
 | Status | Count |
 |---|---|
-| ❌ No Code | 293 |
+| ❌ No Code | 297 |
 | ⭐ Code | 261 |
-| 🌐 Project Page | 216 |
+| 🌐 Project Page | 220 |
 | ⏳ Code Coming Soon | 48 |
 | 📦 Dataset | 20 |
 | 🧩 Partial Code | 13 |
@@ -101,6 +101,20 @@ See `no_code_or_uncertain.md` for the explicit list. Categories with most uncert
 
 
 ## Weekly Digest Runs
+
+### 2026-12-04 — 8 new, 0 updated
+- Window: 2026-11-28T00:00Z → 2026-12-04T23:59Z.
+- Sources searched: pulled `origin/main`; arXiv's submitted-date API was rate-limited, so screened the 2026-12-04 category RSS feeds for cs.RO, cs.CV, cs.LG, and cs.GR (952 total feed records: 175, 391, 368, and 18 respectively), then deduplicated retained arXiv IDs against `papers.csv` and `research_chunks/*.md`. Direct abstract/project inspection was used for status verification.
+- Counts: 8 new in-scope records added; 0 existing records received a verified revision or code-status change. Touched sections: `02_hoi_motion.md`, `03_wbc_tracking.md`, `04_loco_manip.md`, `05_foundation.md`, and `07_data_bench_s2r.md`.
+- New entries by source chunk:
+  - `02_hoi_motion.md` — 1 entry: InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation (2612.05040).
+  - `03_wbc_tracking.md` — 4 entries: MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions (2612.05191), Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers (2612.05294), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control (2612.05318), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors (2612.05666).
+  - `04_loco_manip.md` — 1 entry: ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors (2612.05833).
+  - `05_foundation.md` — 1 entry: RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model (2612.06159).
+  - `07_data_bench_s2r.md` — 1 entry: HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions (2612.05026).
+- Verified code repos: none. `BAAI-AETHER/Thor2` was checked and contains only the project website/assets, so it remains project-only.
+- Unresolved code-status URLs: https://zero-tracker.github.io/; https://github.com/BAAI-AETHER/Thor2; https://Robo-Mo.github.io; https://scholarchoi-yjchoi.github.io/HuGEM/. No official method implementation was exposed during inspection.
+- Inspected but excluded: StyleWarp (2612.06111) as primarily a stylized robot-character locomotion method with only a secondary simulated-humanoid experiment; Clay4D (2612.06274) as human-motion reconstruction rather than HOI generation/control; generic quadruped locomotion, hand-only manipulation, navigation, and non-humanoid world-model work.
 
 ### 2026-11-27 — 18 new, 0 updated
 - Window: 2026-11-20T00:00Z → 2026-11-27T23:59Z.

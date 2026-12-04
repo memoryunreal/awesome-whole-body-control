@@ -1657,6 +1657,27 @@ Coverage: 2022-2026 (priority on 2024-2026). Combines (1) datasets & benchmarks 
   one_line: Releases a low-cost meter-scale humanoid ecosystem with CAD, BOM, assembly materials, locomotion training, and VR teleoperation.
   why_it_matters: Supplies a practical reproducible hardware-and-software stack for whole-body humanoid research beyond closed platforms.
 
+## Weekly additions — 2026-12-04
+
+- title: HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions
+  authors: Yeongjae Choi; Woo-han Yun; Jaeho Shin; Jaehong Kim; ByungOk Han
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05026
+  paper_url: https://arxiv.org/abs/2612.05026
+  project_url: https://scholarchoi-yjchoi.github.io/HuGEM/
+  code_url: ""
+  dataset_url: ""
+  category: Datasets-Benchmarks
+  task_tags: [humanoid-manipulation, language-instructions, real-robot-dataset, benchmark]
+  robot_platform: humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: false
+  code_status: 🌐 Project Page
+  one_line: Provides 33,365 real humanoid-manipulation demonstrations paired with both goal-level and execution-level language instructions.
+  why_it_matters: Isolates instruction-following fidelity from task success when policies must handle varying command specificity.
+
 ## Notes
 ## Weekly additions — 2026-11-20
 

@@ -3412,3 +3412,24 @@ Code-status legend: ⭐ Code | 🧩 Partial Code | 📦 Dataset | 🌐 Project P
   code_status: ⭐ Code
   one_line: Improves self-played humanoid parcel handover by randomizing an unobserved partner start delay.
   why_it_matters: The official repository includes training, evaluation, checkpoints, and task assets for studying robustness to unseen partners.
+
+## Weekly additions — 2026-12-04
+
+- title: ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors
+  authors: Wontaek Kim; Daesol Cho; Jeongeun Park; Minjung Kim; Chan Lee; Jennifer G. Kim; Sehoon Ha
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.05833
+  paper_url: https://arxiv.org/abs/2612.05833
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Loco-Manipulation
+  task_tags: [agentic-control, motion-adaptation, visual-language-model, RGB-D, humanoid]
+  robot_platform: humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Uses a fast visual-language decision model to continually edit a selected motion and invokes language reasoning only when adaptation fails.
+  why_it_matters: Couples low-latency reactive motion editing with sparse high-level replanning for dynamic humanoid loco-manipulation.

@@ -75,50 +75,40 @@ See [setup, scheduling, and data contracts](docs/paper-watch.md). Scholar sends 
 
 ## Last Week Updates
 
-_Latest digest: **2026-11-27** — **18 new**, **0 updated**._
+_Latest digest: **2026-12-04** — **8 new**, **0 updated**._
 
 ### Added by Section
 
-- `02_hoi_motion`: 1 entry — FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation (2611.34884).
-- `03_wbc_tracking`: 5 entries — Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain (2611.34569), DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking (2611.32944), BARE: Body-Aware Reflexive Evasion for Humanoid Robots (2611.32642), Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking (2611.27648), S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals (2611.27552).
-- `04_loco_manip`: 8 entries — Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid (2611.33828), EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances (2611.32260), Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction (2611.31863), CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors (2611.30449), PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation (2611.30077), CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments (2611.29749), Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers (2611.27338), BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight (2611.27047).
-- `05_foundation`: 3 entries — DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models (2611.32665), ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control (2611.29277), Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control (2611.29897).
-- `07_data_bench_s2r`: 1 entry — Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education (2611.29868).
+- `02_hoi_motion`: 1 entry — InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation (2612.05040).
+- `03_wbc_tracking`: 4 entries — MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions (2612.05191), Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers (2612.05294), Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control (2612.05318), Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors (2612.05666).
+- `04_loco_manip`: 1 entry — ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors (2612.05833).
+- `05_foundation`: 1 entry — RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model (2612.06159).
+- `07_data_bench_s2r`: 1 entry — HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions (2612.05026).
 
 ### New Entries
 
 #### Human-Object Interaction Motion Generation
 
-- ⏳ 🤖 🧍 **[FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884)** — `arXiv 2026.11` — Generates full-body, finger-specific HOI motions and uses them as priors for contact-strategy discovery in a physics digital twin.
+- ❌ **[InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation](https://arxiv.org/abs/2612.05040)** — `arXiv 2026.12` — Introduces a 24-hour, 54-scene HOSI dataset and a hierarchical diffusion generator for scene-scale motion and fine hand--object contact.
 
 #### Whole-Body Motion Tracking and Imitation
 
-- ⏳ 🤖 🧍 **[Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569)** — `arXiv 2026.11` — Trains proprioceptive humanoid policies with an elastic-membrane terrain model for zero-shot balance and jumping on deformable surfaces.
-- ❌ 🤖 🧍 **[DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944)** — `arXiv 2026.11` — Predicts contact wrenches and residual forces inside closed-form forward dynamics for differentiable humanoid motion tracking.
-- ❌ 🤖 🧍 **[BARE: Body-Aware Reflexive Evasion for Humanoid Robots](https://arxiv.org/abs/2611.32642)** — `arXiv 2026.11` — Selects and time-warps retargeted evasive motions using link-level risk, then stabilizes localized whole-body avoidance responses.
-- ❌ 🧍 🧱 **[Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking](https://arxiv.org/abs/2611.27648)** — `arXiv 2026.11` — Caps unreliable high-norm imagined gradients and prioritizes verified world-model rollout starts for fast motion-tracker training.
-- ❌ 🤖 🧍 **[S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552)** — `arXiv 2026.11` — Generates natural whole-body transitions from target posture, world pose, and arrival time without a dense reference trajectory.
+- ❌ 🤖 🧍 **[MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)** — `arXiv 2026.12` — Coordinates streaming text- or music-conditioned motion generation with continuous whole-body tracking across segment and command boundaries.
+- 🌐 🧍 🧱 **[Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)** — `arXiv 2026.12` — Uses Jacobian-structured motion--wrench dual-space attention to track motions zero-shot across unseen humanoid embodiments.
+- ❌ 🧍 🧱 **[Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](https://arxiv.org/abs/2612.05318)** — `arXiv 2026.12` — Stabilizes differentiable world-model training with capped long-horizon gradients, derivative-aligned critics, and error-aware rollouts.
+- 🌐 🤖 🧍 **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)** — `arXiv 2026.12` — Learns force-aware whole-body control from aligned VR motion and hand-force demonstrations without force sensors at deployment.
 
 #### Whole-Body Control and Loco-Manipulation
 
-- ❌ 🤖 🧍 **[Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828)** — `arXiv 2026.11` — Learns a single policy that coordinates stepping, balance, and object manipulation to pivot-walk a heavy box.
-- ⏳ 🤖 🧍 **[EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances](https://arxiv.org/abs/2611.32260)** — `arXiv 2026.11` — Converts egocentric video into humanoid actions and explicit hand-object affordances for VLA post-training without robot teleoperation data.
-- 🌐 🤖 🧍 **[Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863)** — `arXiv 2026.11` — Adds a lightweight adapter to a behavior foundation model for shared terrain and object-interaction domains.
-- 🌐 🤖 🧍 **[CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors](https://arxiv.org/abs/2611.30449)** — `arXiv 2026.11` — Grounds a multi-source body-and-hand motion predictor with a coordination-oriented action expert for unified humanoid loco-manipulation.
-- 🌐 🤖 🧍 **[PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation](https://arxiv.org/abs/2611.30077)** — `arXiv 2026.11` — Augments one human reference with feasible mass-and-slope variants, then distills them into an adaptive G1 box-pushing controller.
-- 🌐 🧍 🧱 **[CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749)** — `arXiv 2026.11` — Uses a relational world model to choose shared waypoint commands for obstacle-constrained cooperative humanoid transport.
-- ⏳ 🧍 🧱 **[Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers](https://arxiv.org/abs/2611.27338)** — `arXiv 2026.11` — Maps action-space perturbation search through a local policy-Jacobian inverse to steer a frozen humanoid controller in latent space.
-- ❌ 🧍 🧱 **[BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight](https://arxiv.org/abs/2611.27047)** — `arXiv 2026.11` — Adds privileged dual-view future-feature supervision to an egocentric humanoid VLA and discards the foresight expert at deployment.
+- ❌ 🤖 🧍 **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** — `arXiv 2026.12` — Uses a fast visual-language decision model to continually edit a selected motion and invokes language reasoning only when adaptation fails.
 
 #### Humanoid Foundation Models and Generalist Policies
 
-- ❌ 🧍 🧱 **[DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665)** — `arXiv 2026.11` — Backpropagates execution losses through an action-conditioned world model, frozen SONIC controller, and GR00T action sampler.
-- ⭐ 🤖 🧍 **[ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277)** — `arXiv 2026.11` — Trains a world-action model to jointly forecast scene features and measured whole-body joint trajectories for humanoid VLAs.
-- ⭐ 🤖 🧍 **[Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](https://arxiv.org/abs/2611.29897)** — `arXiv 2026.11` — Combines root/body diffusion, recurrent Mamba state, and persistent content memory for streaming long-horizon humanoid motion control.
+- 🌐 🤖 🧍 **[RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159)** — `arXiv 2026.12` — Uses a tracker-guided differentiable world model to steer text- and music-conditioned humanoid motion diffusion toward executable trajectories.
 
-#### Sim-to-Real and Deployment Systems
+#### Datasets and Benchmarks
 
-- ⭐ 🤖 🧍 **[Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education](https://arxiv.org/abs/2611.29868)** — `arXiv 2026.11` — Releases a low-cost meter-scale humanoid ecosystem with CAD, BOM, assembly materials, locomotion training, and VR teleoperation.
+- 🌐 🤖 🧍 **[HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026)** — `arXiv 2026.12` — Provides 33,365 real humanoid-manipulation demonstrations paired with both goal-level and execution-level language instructions.
 
 ### Most Implementation-Ready Papers (verified official code)
 - ⭐ **[AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization](https://arxiv.org/abs/2608.29242)** — `arXiv 2026.08` — Factorizes egocentric interaction data into action, camera, and embodiment controls to generate robot-native video-action rollouts and improve real IRON humanoid manipulation.
@@ -167,11 +157,11 @@ _Latest digest: **2026-11-27** — **18 new**, **0 updated**._
 
 ---
 
-_Total unique entries: **852**. Verified open-source: **261**._
+_Total unique entries: **860**. Verified open-source: **261**._
 
 ## Human-Object Interaction Motion Generation
 
-_70 entries._
+_71 entries._
 
 - ⭐ 🧍 🧱 **[DragMesh-2: Physically Plausible Dexterous Hand-Object Interaction with Articulated Objects](https://arxiv.org/abs/2606.15133)** `arXiv 2026.06` `HOI-Motion-Gen`
   Tianshan Zhang et al..
@@ -299,6 +289,11 @@ _70 entries._
 - ❌ **[InterPrior - Scaling Generative Control for Physics-Based Human-Object Interactions](https://arxiv.org/abs/2602.06035)** `arXiv 2026.02` `HOI`
   Scaling generative control for physics-based HOI.
   Links: [Paper](https://arxiv.org/abs/2602.06035)
+
+- ❌ **[InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation](https://arxiv.org/abs/2612.05040)** `arXiv 2026.12` `HOI-Motion-Gen`
+  Yukang Gao et al..
+  Introduces a 24-hour, 54-scene HOSI dataset and a hierarchical diffusion generator for scene-scale motion and fine hand--object contact.
+  Links: [Paper](https://arxiv.org/abs/2612.05040)
 
 - ❌ **[JointHOI: Jointly Generating Contact Maps Enhances Hand Object Interaction Generation](https://arxiv.org/abs/2607.01768)** `arXiv 2026.07` `dexterous hand-object interaction` `HOI-Motion-Gen`
   Mingyeong Song et al..
@@ -699,7 +694,7 @@ _27 entries._
 
 ## Whole-Body Motion Tracking and Imitation
 
-_253 entries._
+_257 entries._
 
 - ⭐ 🤖 🧍 **[Closing the Loop on the Poppy Humanoid: Bipedal Locomotion with Linear-Quadratic Control and Learned Cost Functions](https://arxiv.org/abs/2608.26505)** `arXiv 2026.08` `Poppy Humanoid` `WBC`
   Xulin Chen et al..
@@ -995,6 +990,11 @@ _253 entries._
   Predicts 29-DoF whole-body actions from language and egocentric RGB so a G1 can traverse cluttered indoor scenes rather than plan only 2D paths.
   Links: [Project](https://tango-vla.github.io/tango-vla.github.io) · [Paper](https://arxiv.org/abs/2609.09158)
 
+- 🌐 🤖 🧍 **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
+  Gangyang Li et al..
+  Learns force-aware whole-body control from aligned VR motion and hand-force demonstrations without force sensors at deployment.
+  Links: [Project](https://github.com/BAAI-AETHER/Thor2) · [Paper](https://arxiv.org/abs/2612.05666)
+
 - 🌐 🤖 🧍 **[Watch Your Step: Anticipated Perception for Humanoid Locomotion](https://arxiv.org/abs/2610.29612)** `arXiv 2026.10` `Unitree G1` `Motion-Imitation`
   Matthias Heyrman et al..
   Predicts future footholds and supplies terrain patches around them rather than a dense elevation map to the policy.
@@ -1026,6 +1026,11 @@ _253 entries._
   Jingyan Zhang et al..
   Joint action-state-text diffusion transformer for long-horizon language-driven physics-based humanoid control.
   Links: [Project](https://zhanglele12138.github.io/SCRIPT/) · [Paper](https://arxiv.org/abs/2605.22894)
+
+- 🌐 🧍 🧱 **[Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers](https://arxiv.org/abs/2612.05294)** `arXiv 2026.12` `33 simulated commercial humanoids` `Motion-Imitation`
+  Yifei Huang et al..
+  Uses Jacobian-structured motion--wrench dual-space attention to track motions zero-shot across unseen humanoid embodiments.
+  Links: [Project](https://zero-tracker.github.io/) · [Paper](https://arxiv.org/abs/2612.05294)
 
 - ⏳ 🤖 🧍 **[ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control](https://arxiv.org/abs/2609.00677)** `arXiv 2026.09` `Unitree G1` `WBC`
   Yan Wu et al..
@@ -1242,6 +1247,11 @@ _253 entries._
   Builds a command-conditioned locomotion substrate first, then gates a multi-directional library of retargeted kicking skills on top.
   Links: [Paper](https://arxiv.org/abs/2609.38852)
 
+- ❌ 🤖 🧍 **[MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
+  Yuwei Gui et al..
+  Coordinates streaming text- or music-conditioned motion generation with continuous whole-body tracking across segment and command boundaries.
+  Links: [Paper](https://arxiv.org/abs/2612.05191)
+
 - ❌ 🤖 🧍 **[PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots](https://arxiv.org/abs/2608.28213)** `arXiv 2026.08` `Unitree G1` `WBC`
   Yan Pan et al..
   Composes action and affect priors in a shared latent space to generate editable valence-arousal-conditioned whole-body G1 motions in real time.
@@ -1454,6 +1464,11 @@ _253 entries._
   Nico Bohlinger et al..
   Replaces unobservable base-velocity rewards with commanded acceleration tracking to learn humanoid walking from onboard IMU signals.
   Links: [Paper](https://arxiv.org/abs/2611.08857)
+
+- ❌ 🧍 🧱 **[Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](https://arxiv.org/abs/2612.05318)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
+  Han Yu et al..
+  Stabilizes differentiable world-model training with capped long-horizon gradients, derivative-aligned critics, and error-aware rollouts.
+  Links: [Paper](https://arxiv.org/abs/2612.05318)
 
 - ❌ 🧍 🧱 **[Test-Time Motion Steering for Perceptive Humanoid Fall Recovery](https://arxiv.org/abs/2610.30061)** `arXiv 2026.10` `humanoid robot` `Motion-Imitation`
   Yifan Xu et al..
@@ -1958,7 +1973,7 @@ _253 entries._
 
 ## Whole-Body Control and Loco-Manipulation
 
-_177 entries._
+_178 entries._
 
 - ⭐ 🤖 🧍 **[CoorDex: Coordinating Body and Hand Priors for Continuous Dexterous Humanoid Loco-Manipulation](https://arxiv.org/abs/2606.23680)** `arXiv 2026.06` `Unitree G1 + WUJI hand` `Loco-Manipulation`
   Sikai Li et al..
@@ -2364,6 +2379,11 @@ _177 entries._
   Zhe Li et al..
   Predicts controller-compatible whole-body action latents from language, vision, and proprioception for concurrent real-world humanoid household loco-manipulation.
   Links: [Paper](https://arxiv.org/abs/2608.06375)
+
+- ❌ 🤖 🧍 **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** `arXiv 2026.12` `humanoid robot` `Loco-Manipulation`
+  Wontaek Kim et al..
+  Uses a fast visual-language decision model to continually edit a selected motion and invokes language reasoning only when adaptation fails.
+  Links: [Paper](https://arxiv.org/abs/2612.05833)
 
 - ❌ 🤖 🧍 **[AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction](https://arxiv.org/abs/2611.07712)** `arXiv 2026.11` `Unitree G1 with dexterous hands` `Loco-Manipulation`
   Nikita Kuzmin et al..
@@ -2857,7 +2877,7 @@ _177 entries._
 
 ## Humanoid Foundation Models and Generalist Policies
 
-_100 entries._
+_101 entries._
 
 - ⭐ 🤖 🧍 **[AnyWorld: Factorized Egocentric World Models for Cross-Embodiment Generalization](https://arxiv.org/abs/2608.29242)** `arXiv 2026.08` `RoboCasa GR1 / IRON humanoid robot` `Foundation`
   Cheng Chen et al..
@@ -2941,6 +2961,11 @@ _100 entries._
   Xiaopeng Lin et al..
   Converts synchronized ego-exo human videos into controller-aligned humanoid action chunks for VLA post-training on a human-aligned 60-DoF upper-body robot.
   Links: [Project](https://zgc-embodyai.github.io/Human-as-Humanoid) · [Paper](https://arxiv.org/abs/2606.32009)
+
+- 🌐 🤖 🧍 **[RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159)** `arXiv 2026.12` `humanoid robot` `Humanoid-Foundation`
+  Chenhui Dong et al..
+  Uses a tracker-guided differentiable world model to steer text- and music-conditioned humanoid motion diffusion toward executable trajectories.
+  Links: [Project](https://Robo-Mo.github.io) · [Paper](https://arxiv.org/abs/2612.06159)
 
 - 🌐 🤖 🧍 **[WholeBodyWAM: Generalizing Pre-trained World-Action Priors to Humanoid Loco-Manipulation via WBC-Grounded Coordination](https://arxiv.org/abs/2609.16644)** `arXiv 2026.09` `humanoid loco-manipulation` `Foundation`
   Zhuo Li et al..
@@ -3767,7 +3792,7 @@ _45 entries._
 
 ## Datasets and Benchmarks
 
-_76 entries._
+_77 entries._
 
 - ⭐ 🤖 🧍 **[HumanoidToolBench: Benchmarking Humanoid Tool Use from Selection to Mobile Execution](https://arxiv.org/abs/2610.02089)** `arXiv 2026.10` `Unitree G1` `Dataset`
   Kyochul Jang et al..
@@ -3798,6 +3823,11 @@ _76 entries._
   Yukang Cao et al..
   Releases a synchronized home-capture dataset with egocentric and exocentric video, full-body and hand motion, object trajectories, audio, and tactile signals.
   Links: [Project](https://ace-data-engine.github.io/ACE-Data-0/) · [Paper](https://arxiv.org/abs/2607.28625) · [Dataset](https://huggingface.co/datasets/ACERobotics/ACE-Data-0)
+
+- 🌐 🤖 🧍 **[HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026)** `arXiv 2026.12` `humanoid robot` `Datasets-Benchmarks`
+  Yeongjae Choi et al..
+  Provides 33,365 real humanoid-manipulation demonstrations paired with both goal-level and execution-level language instructions.
+  Links: [Project](https://scholarchoi-yjchoi.github.io/HuGEM/) · [Paper](https://arxiv.org/abs/2612.05026)
 
 - 🌐 **[ComFree-Sim - A GPU-Parallelized Analytical Contact Physics Engine for Scalable Contact-Rich Robotics Simulation and Control](https://arxiv.org/abs/2603.12185)** `arXiv 2026.03` `Dataset`
   GPU-parallel analytical contact physics engine.
@@ -4141,6 +4171,7 @@ _76 entries._
 | 2026 | [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for](https://arxiv.org/abs/2611.26293) | — | — | ⭐ Code | Unifies CPU MuJoCo, MJX, and MjWarp whole-body imitation-learning tasks across h |
 | 2026 | [HiPHI: A Large-Scale Benchmark for High-Precision Human Moti](https://arxiv.org/abs/2608.16222) | human motion data / Unitree G1 policy evaluation | ✅ | 📦 Dataset | Releases a 600-hour-scale high-precision whole-body human motion and object-inte |
 | 2026 | [ACE-Data-0: Human-Centric Ambient Capture as Embodied Data E](https://arxiv.org/abs/2607.28625) | N/A (human demonstrations for embodied AI) | — | 📦 Dataset | Releases a synchronized home-capture dataset with egocentric and exocentric vide |
+| 2026 | [HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and](https://arxiv.org/abs/2612.05026) | humanoid robot | ✅ | 🌐 Project Page | Provides 33,365 real humanoid-manipulation demonstrations paired with both goal- |
 | 2026 | [ComFree-Sim - A GPU-Parallelized Analytical Contact Physics ](https://arxiv.org/abs/2603.12185) | — | — | 🌐 Project Page | GPU-parallel analytical contact physics engine. |
 | 2026 | [HumanoidArena: Benchmarking Egocentric Hierarchical Whole-Bo](https://arxiv.org/abs/2606.17833) | humanoid | — | 🌐 Project Page | Simulation-first benchmark evaluating whether high-level egocentric policies pro |
 | 2026 | [Labimus: A Simulation and Benchmark for Humanoid Dexterous M](https://arxiv.org/abs/2606.31037) | humanoid dexterous hands | — | 🌐 Project Page | Reconstructs organic-chemistry workstations and defines precision-critical human |
@@ -4149,7 +4180,6 @@ _76 entries._
 | 2026 | [RoboTacDex: A Dexterous Visual-Tactile-Action Dataset for Hu](https://arxiv.org/abs/2606.31836) | Unitree G1 | ✅ | ⏳ Code Coming Soon | Collects 6k Unitree G1 dexterous-manipulation trajectories across 19 tasks with  |
 | 2026 | [HumanoidVLN: A Physics-Grounded Simulator and Benchmark for ](https://arxiv.org/abs/2608.12860) | Unitree G1 / Unitree H1 / custom humanoids | — | ⏳ Code Coming Soon | Builds a physics-grounded VLN benchmark across multiple humanoid embodiments wit |
 | 2026 | [How to Better Train VLAs: Lessons Learned From the REAL-I Ch](https://arxiv.org/abs/2609.13679) | shared dual-arm humanoid platform | ✅ | ❌ No Code | Summarizes the REAL-I Challenge tasks, shared humanoid deployment setup, winning |
-| 2026 | [Traceable Human-to-Humanoid Sign Language Benchmarking](https://arxiv.org/abs/2609.33354) | humanoid signing | ✅ | ❌ No Code | Builds HumanoidCSL-20K with source, repaired human motion, direct robot referenc |
 
 ## Evaluation Metrics and Contact Modeling
 

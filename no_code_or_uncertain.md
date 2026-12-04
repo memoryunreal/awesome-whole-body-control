@@ -1,8 +1,8 @@
 # Papers with No Code or Uncertain Status
 
-Papers where official code could not be verified (341 entries). Status is one of: ❌ No Code Found · ⏳ Code Coming Soon · ❓ Uncertain.
+Papers where official code could not be verified (345 entries). Status is one of: ❌ No Code Found · ⏳ Code Coming Soon · ❓ Uncertain.
 
-## Human-Object Interaction Motion Generation (30)
+## Human-Object Interaction Motion Generation (31)
 
 - ⏳ 🤖 🧍 **[FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884)** `arXiv 2026.11` `HOI-Motion-Gen`
   Yujia Zeng et al..
@@ -67,6 +67,11 @@ Papers where official code could not be verified (341 entries). Status is one of
 - ❌ **[InterPrior - Scaling Generative Control for Physics-Based Human-Object Interactions](https://arxiv.org/abs/2602.06035)** `arXiv 2026.02` `HOI`
   Scaling generative control for physics-based HOI.
   Links: [Paper](https://arxiv.org/abs/2602.06035)
+
+- ❌ **[InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation](https://arxiv.org/abs/2612.05040)** `arXiv 2026.12` `HOI-Motion-Gen`
+  Yukang Gao et al..
+  Introduces a 24-hour, 54-scene HOSI dataset and a hierarchical diffusion generator for scene-scale motion and fine hand--object contact.
+  Links: [Paper](https://arxiv.org/abs/2612.05040)
 
 - ❌ **[JointHOI: Jointly Generating Contact Maps Enhances Hand Object Interaction Generation](https://arxiv.org/abs/2607.01768)** `arXiv 2026.07` `dexterous hand-object interaction` `HOI-Motion-Gen`
   Mingyeong Song et al..
@@ -204,7 +209,7 @@ Papers where official code could not be verified (341 entries). Status is one of
   Links: [Paper](https://dl.acm.org/doi/10.1145/3450626.3459830)
 
 
-## Whole-Body Motion Tracking and Imitation (119)
+## Whole-Body Motion Tracking and Imitation (121)
 
 - ⏳ 🤖 🧍 **[ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control](https://arxiv.org/abs/2609.00677)** `arXiv 2026.09` `Unitree G1` `WBC`
   Yan Wu et al..
@@ -421,6 +426,11 @@ Papers where official code could not be verified (341 entries). Status is one of
   Builds a command-conditioned locomotion substrate first, then gates a multi-directional library of retargeted kicking skills on top.
   Links: [Paper](https://arxiv.org/abs/2609.38852)
 
+- ❌ 🤖 🧍 **[MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
+  Yuwei Gui et al..
+  Coordinates streaming text- or music-conditioned motion generation with continuous whole-body tracking across segment and command boundaries.
+  Links: [Paper](https://arxiv.org/abs/2612.05191)
+
 - ❌ 🤖 🧍 **[PAMoR: Parameterized Affective Motion Generation in Real Time for Humanoid Robots](https://arxiv.org/abs/2608.28213)** `arXiv 2026.08` `Unitree G1` `WBC`
   Yan Pan et al..
   Composes action and affect priors in a shared latent space to generate editable valence-arousal-conditioned whole-body G1 motions in real time.
@@ -634,6 +644,11 @@ Papers where official code could not be verified (341 entries). Status is one of
   Replaces unobservable base-velocity rewards with commanded acceleration tracking to learn humanoid walking from onboard IMU signals.
   Links: [Paper](https://arxiv.org/abs/2611.08857)
 
+- ❌ 🧍 🧱 **[Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](https://arxiv.org/abs/2612.05318)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
+  Han Yu et al..
+  Stabilizes differentiable world-model training with capped long-horizon gradients, derivative-aligned critics, and error-aware rollouts.
+  Links: [Paper](https://arxiv.org/abs/2612.05318)
+
 - ❌ 🧍 🧱 **[Test-Time Motion Steering for Perceptive Humanoid Fall Recovery](https://arxiv.org/abs/2610.30061)** `arXiv 2026.10` `humanoid robot` `Motion-Imitation`
   Yifan Xu et al..
   Steers a perceptive recovery motion prior at inference time toward scene- and task-specific stand-up trajectories.
@@ -785,7 +800,7 @@ Papers where official code could not be verified (341 entries). Status is one of
   Links: [Paper](https://arxiv.org/abs/2011.01387)
 
 
-## Whole-Body Control and Loco-Manipulation (67)
+## Whole-Body Control and Loco-Manipulation (68)
 
 - ⏳ 🤖 🧍 **[DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations](https://arxiv.org/abs/2609.34724)** `arXiv 2026.09` `Unitree G1 + Inspire dexterous hands` `Loco-Manipulation`
   Naichuan Sun et al..
@@ -856,6 +871,11 @@ Papers where official code could not be verified (341 entries). Status is one of
   Zhe Li et al..
   Predicts controller-compatible whole-body action latents from language, vision, and proprioception for concurrent real-world humanoid household loco-manipulation.
   Links: [Paper](https://arxiv.org/abs/2608.06375)
+
+- ❌ 🤖 🧍 **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)** `arXiv 2026.12` `humanoid robot` `Loco-Manipulation`
+  Wontaek Kim et al..
+  Uses a fast visual-language decision model to continually edit a selected motion and invokes language reasoning only when adaptation fails.
+  Links: [Paper](https://arxiv.org/abs/2612.05833)
 
 - ❌ 🤖 🧍 **[AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction](https://arxiv.org/abs/2611.07712)** `arXiv 2026.11` `Unitree G1 with dexterous hands` `Loco-Manipulation`
   Nikita Kuzmin et al..
