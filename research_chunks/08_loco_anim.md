@@ -1095,3 +1095,43 @@ Time range: 2018-2026 (priority on 2024-2026). ~45 papers covering humanoid WBC,
 ---
 
 (End of slice. ~46 entries.)
+
+## Weekly additions — 2026-12-11
+
+- title: SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking
+  authors: Yuhao Chen; Yifeng Xu
+  year: 2026
+  venue: AAAI 2027 / arXiv 2026.12
+  arxiv_id: 2612.14127
+  paper_url: https://arxiv.org/abs/2612.14127
+  project_url: https://yhc-1.github.io/SoLO/
+  code_url: ""
+  dataset_url: ""
+  category: Physics-Anim
+  task_tags: [latent-control, trajectory-tracking, PULSE, humanoid, motion-prior]
+  robot_platform: simulated humanoid character
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ⏳ Code Coming Soon
+  one_line: Uses one relative lookahead target to steer a frozen latent motion prior through commanded paths and speeds.
+  why_it_matters: Replaces brittle dense waypoint conditioning with a compact interface that improves high-speed trajectory tracking; code and weights are announced as coming soon.
+
+- title: From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel
+  authors: Aliasghar Arab; Farshad Khorrami
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.14151
+  paper_url: https://arxiv.org/abs/2612.14151
+  project_url: https://aliarb.github.io/humanoid-ride/
+  code_url: ""
+  dataset_url: ""
+  category: Physics-Anim
+  task_tags: [whole-body-control, self-balancing-wheel, constrained-RL, curriculum, humanoid]
+  robot_platform: simulated humanoid on a self-balancing wheel
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ⏳ Code Coming Soon
+  one_line: Uses manual-derived safety predicates and staged residual authority to learn humanoid riding while retaining earlier certified skills.
+  why_it_matters: Explores a demanding whole-body balance and navigation setting with explicit skill-retention constraints; code is announced as coming soon.

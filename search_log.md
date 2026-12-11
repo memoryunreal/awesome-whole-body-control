@@ -5,39 +5,39 @@
 | Chunk | Records | Description |
 |---|---|---|
 | `01_seed.md` | 201 | Seed list from YanjieZe/awesome-humanoid-robot-learning |
-| `02_hoi_motion.md` | 111 | HOI motion generation + object-aware human motion synthesis |
-| `03_wbc_tracking.md` | 212 | Whole-body motion tracking and imitation |
-| `04_loco_manip.md` | 184 | Whole-body control and loco-manipulation |
+| `02_hoi_motion.md` | 113 | HOI motion generation + object-aware human motion synthesis |
+| `03_wbc_tracking.md` | 218 | Whole-body motion tracking and imitation |
+| `04_loco_manip.md` | 186 | Whole-body control and loco-manipulation |
 | `05_foundation.md` | 87 | Humanoid foundation models and generalist VLAs |
 | `06_retarget_teleop.md` | 95 | Human-to-humanoid retargeting + teleop |
-| `07_data_bench_s2r.md` | 109 | Datasets, benchmarks, sim-to-real, contact metrics |
-| `08_loco_anim.md` | 60 | Locomotion + physics-based character animation |
+| `07_data_bench_s2r.md` | 111 | Datasets, benchmarks, sim-to-real, contact metrics |
+| `08_loco_anim.md` | 62 | Locomotion + physics-based character animation |
 
-**Total unique papers after deduplication: 860**
+**Total unique papers after deduplication: 874**
 
 ## Per-Category Counts
 
-- Human-Object Interaction Motion Generation: 71
+- Human-Object Interaction Motion Generation: 73
 - Object-Aware Human Motion Synthesis: 27
-- Whole-Body Motion Tracking and Imitation: 257
-- Whole-Body Control and Loco-Manipulation: 178
+- Whole-Body Motion Tracking and Imitation: 263
+- Whole-Body Control and Loco-Manipulation: 180
 - Humanoid Foundation Models and Generalist Policies: 101
 - Human-to-Humanoid Retargeting: 35
 - Teleoperation and Demonstration Collection: 45
-- Datasets and Benchmarks: 77
+- Datasets and Benchmarks: 79
 - Evaluation Metrics and Contact Modeling: 14
 - Sim-to-Real and Deployment Systems: 26
-- Related Character Animation and Physics-Based Motion Generation: 29
+- Related Character Animation and Physics-Based Motion Generation: 31
 
 ## Code-Status Histogram
 
 | Status | Count |
 |---|---|
-| ❌ No Code | 297 |
+| ❌ No Code | 306 |
 | ⭐ Code | 261 |
 | 🌐 Project Page | 220 |
-| ⏳ Code Coming Soon | 48 |
-| 📦 Dataset | 20 |
+| ⏳ Code Coming Soon | 52 |
+| 📦 Dataset | 21 |
 | 🧩 Partial Code | 13 |
 | 🔁 Unofficial Code | 1 |
 
@@ -101,6 +101,20 @@ See `no_code_or_uncertain.md` for the explicit list. Categories with most uncert
 
 
 ## Weekly Digest Runs
+
+### 2026-12-11 — 14 new, 0 updated
+- Window: 2026-12-04T00:00Z → 2026-12-11T23:59Z.
+- Sources searched: pulled `origin/main`; screened submitted-date arXiv API results for cs.RO (200), cs.CV (200), and cs.GR (70), plus the cs.LG RSS feed (363). The submitted-date cs.LG API request was rate-limited; RSS screening filled that category coverage. Candidate IDs were deduplicated against `papers.csv` and all `research_chunks/*.md`, then abstracts, project pages, and the official Emelia repository were inspected.
+- Counts: 14 new in-scope records added; 0 existing records received a verified revision or code-status change. Touched sections: `02_hoi_motion.md`, `03_wbc_tracking.md`, `04_loco_manip.md`, `07_data_bench_s2r.md`, and `08_loco_anim.md`.
+- New entries by source chunk:
+  - `02_hoi_motion.md` — 2 entries: UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction (2612.17239), EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation (2612.15791).
+  - `03_wbc_tracking.md` — 6 entries: CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids (2612.17317), BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion (2612.16671), TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback (2612.16392), Reflexshield: force-estimated action blending for compliant humanoid control (2612.16264), LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze (2612.15247), Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies (2612.13867).
+  - `04_loco_manip.md` — 2 entries: Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation (2612.16207), OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation (2612.16075).
+  - `07_data_bench_s2r.md` — 2 entries: FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions (2612.15683), The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real (2612.14294).
+  - `08_loco_anim.md` — 2 entries: SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking (2612.14127), From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel (2612.14151).
+- Verified official code repos: none. https://github.com/Nangongyeee/Emelia was inspected and currently contains only a README and project-site material, so it remains `⏳ Code Coming Soon`.
+- Unresolved code-status URLs: https://canonmimic.github.io/ (code and policy announced as coming soon); https://nangongyeee.github.io/Emelia/ and https://github.com/Nangongyeee/Emelia (release announced, implementation not yet present); https://nvidia-isaac.github.io/FORM-HOI/ and https://huggingface.co/datasets/nvidia/form-hoi (dataset preview released, no method code); https://yhc-1.github.io/SoLO/ and https://aliarb.github.io/humanoid-ride/ (code announced as coming soon). No official implementation was found for the remaining retained records.
+- Inspected but excluded: Generative Action Synthesis (2612.17334), DexReach (2612.17331), REVEAL (2612.16866), REUSE (2612.16579), DexCoRe (2612.14623), and TACT (2612.14276) as hand-only or arm-only manipulation; MiDiVLA (2612.16918), MIRACLE (2612.16936), and generic VLA/world-model/robot-agent work as insufficiently humanoid- or HOI-specific; quadruped, soft-robot, aerial, medical, and generic reconstruction papers were likewise excluded.
 
 ### 2026-12-04 — 8 new, 0 updated
 - Window: 2026-11-28T00:00Z → 2026-12-04T23:59Z.

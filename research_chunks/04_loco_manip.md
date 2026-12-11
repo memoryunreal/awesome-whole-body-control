@@ -3433,3 +3433,43 @@ Code-status legend: ⭐ Code | 🧩 Partial Code | 📦 Dataset | 🌐 Project P
   code_status: ❌ No Code Found
   one_line: Uses a fast visual-language decision model to continually edit a selected motion and invokes language reasoning only when adaptation fails.
   why_it_matters: Couples low-latency reactive motion editing with sparse high-level replanning for dynamic humanoid loco-manipulation.
+
+## Weekly additions — 2026-12-11
+
+- title: Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation
+  authors: Tongye Xu; Yumeng Liu; Yijun Fan; Jian Deng; Haojian Lu; Yiyi Liao; Rong Xiong; Yue Wang
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.16207
+  paper_url: https://arxiv.org/abs/2612.16207
+  project_url: https://nangongyeee.github.io/Emelia/
+  code_url: https://github.com/Nangongyeee/Emelia
+  dataset_url: ""
+  category: Loco-Manipulation
+  task_tags: [self-improvement, reference-library, diffusion-world-action, DAgger, Unitree-G1]
+  robot_platform: Unitree G1
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ⏳ Code Coming Soon
+  one_line: Alternates outcome-checked exploration, closed-loop reference rehearsal, and DAgger distillation to grow an executable humanoid skill library.
+  why_it_matters: Reports 122/128 real-G1 task trials from a policy distilled from 651 self-collected demonstrations; the official repository currently contains only release material.
+
+- title: OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation
+  authors: Keqi Zhu; Zhengyao Wang; Zixuan Li; Chenhan Xiong; Haoyang Li; Liyun Yan; Yizhi Chen; Zhanxiang Cao; Yue Gao
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.16075
+  paper_url: https://arxiv.org/abs/2612.16075
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Loco-Manipulation
+  task_tags: [policy-reuse, precision-manipulation, arm-controller, stability-screen, humanoid]
+  robot_platform: physical humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Reuses a frozen whole-body policy with an independent arm controller by compensating the base policy for commanded arm motion.
+  why_it_matters: Enables precision manipulation without lower-body retraining while retaining physical balance feedback.

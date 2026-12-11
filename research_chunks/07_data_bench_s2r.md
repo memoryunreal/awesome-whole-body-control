@@ -1678,6 +1678,46 @@ Coverage: 2022-2026 (priority on 2024-2026). Combines (1) datasets & benchmarks 
   one_line: Provides 33,365 real humanoid-manipulation demonstrations paired with both goal-level and execution-level language instructions.
   why_it_matters: Isolates instruction-following fidelity from task success when policies must handle varying command specificity.
 
+## Weekly additions — 2026-12-11
+
+- title: FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions
+  authors: Daniel Zou; Shalin Jain; Xianghui Xie; Ziqiang Huang; Hang Qiu; Umar Iqbal; Jiefeng Li; Jingrui Yu; Aleksandr Efitorov; Xinghao Zhu; Huihua Zhao; Jan Kautz; Yan Chang; Soha Pouya; Stan Birchfield; Hesam Rabeti; Bowen Wen
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.15683
+  paper_url: https://arxiv.org/abs/2612.15683
+  project_url: https://nvidia-isaac.github.io/FORM-HOI/
+  code_url: ""
+  dataset_url: https://huggingface.co/datasets/nvidia/form-hoi
+  category: Datasets-Benchmarks
+  task_tags: [HOI-dataset, 4D, markerless-capture, humanoid-retargeting, loco-manipulation]
+  robot_platform: humanoid robot
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: 📦 Dataset
+  one_line: Releases 43.6 hours of markerless 4D HOI capture with whole-body motion, object trajectories, and physically grounded humanoid rollouts.
+  why_it_matters: Provides a large human-to-humanoid data source and a live CC-BY dataset preview for reconstruction, forecasting, and policy learning.
+
+- title: The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real
+  authors: Sookwan Han; Junsu Kim; Sihun Lim; Hoseung Choi; Haeun Ji
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.14294
+  paper_url: https://arxiv.org/abs/2612.14294
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Datasets-Benchmarks
+  task_tags: [human-robot-interaction, real2sim2real, wearable-free, physics-twin, humanoid]
+  robot_platform: physical humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Captures natural room-scale interaction without wearables and reconstructs people, objects, and viewpoints in a physics twin.
+  why_it_matters: Demonstrates that a humanoid policy trained from rendered human-interaction twins can transfer to live pointing and greeting tasks.
+
 ## Notes
 ## Weekly additions — 2026-11-20
 

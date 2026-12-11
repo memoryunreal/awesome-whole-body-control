@@ -1,8 +1,8 @@
 # Papers with No Code or Uncertain Status
 
-Papers where official code could not be verified (345 entries). Status is one of: ❌ No Code Found · ⏳ Code Coming Soon · ❓ Uncertain.
+Papers where official code could not be verified (358 entries). Status is one of: ❌ No Code Found · ⏳ Code Coming Soon · ❓ Uncertain.
 
-## Human-Object Interaction Motion Generation (31)
+## Human-Object Interaction Motion Generation (33)
 
 - ⏳ 🤖 🧍 **[FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884)** `arXiv 2026.11` `HOI-Motion-Gen`
   Yujia Zeng et al..
@@ -54,6 +54,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Generates coordinated full-body human and object trajectories using explicit hand-part interaction relations and task feedback.
   Links: [Paper](https://arxiv.org/abs/2611.25166)
 
+- ❌ **[EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791)** `arXiv 2026.12` `HOI-Motion-Gen`
+  Bikram Boote et al..
+  Jointly generates egocentric interaction video and 3D bimanual hand trajectories using reconstructed-scene depth and semantics.
+  Links: [Paper](https://arxiv.org/abs/2612.15791) · [Dataset](EgoStage-Bench)
+
 - ❌ 🧍 🧱 **[From Digital Human Interactions to Physics-Based Humanoid Skills: Physics-Grounded Post-Training of Interaction Generators](https://arxiv.org/abs/2610.10322)** `arXiv 2026.10` `simulated humanoid interaction skills` `HOI-Motion-Gen`
   Kerui Chen et al..
   Couples a digital interaction generator with a humanoid tracking policy, then post-trains the generator from rollout-derived executability and interaction-fidelity preferences.
@@ -97,6 +102,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Chen Su et al..
   Reasons over unified human-object and object-object affordances, then autoregressively generates long-horizon body, hand, and object interactions.
   Links: [Paper](https://arxiv.org/abs/2610.39745)
+
+- ❌ 🧍 🧱 **[UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction](https://arxiv.org/abs/2612.17239)** `arXiv 2026.12` `HOI-Motion-Gen`
+  Junyu Zhang et al..
+  Learns one shape-conditioned physics policy that repairs noisy HOI references and executes them with object-relative grasp targets.
+  Links: [Paper](https://arxiv.org/abs/2612.17239)
 
 - ❌ **[Auto-Regressive Diffusion for Generating 3D HOIs (ARDHOI)](https://arxiv.org/abs/2503.16801)** `AAAI 2025` `HOI-Motion-Gen`
   Zichen Geng, Zeeshan Hayder, Wei Liu, Ajmal Saeed Mian.
@@ -209,7 +219,7 @@ Papers where official code could not be verified (345 entries). Status is one of
   Links: [Paper](https://dl.acm.org/doi/10.1145/3450626.3459830)
 
 
-## Whole-Body Motion Tracking and Imitation (121)
+## Whole-Body Motion Tracking and Imitation (127)
 
 - ⏳ 🤖 🧍 **[ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control](https://arxiv.org/abs/2609.00677)** `arXiv 2026.09` `Unitree G1` `WBC`
   Yan Wu et al..
@@ -281,6 +291,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Post-trains humanoid motion trackers for visual tasks by grafting pretrained visual features into the tracker through parameter-efficient adapters.
   Links: [Project](https://lok-i.github.io/vibe-control/) · [Code](https://github.com/lok-i/vibe) · [Paper](https://arxiv.org/abs/2609.09918)
 
+- ⏳ 🧍 🧱 **[CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids](https://arxiv.org/abs/2612.17317)** `arXiv 2026.12` `16 unseen simulated humanoids` `Motion-Imitation`
+  Gaoxiang Zhao et al..
+  Canonicalizes observations, actions, and body descriptions so a morphology-conditioned tracker can transfer to unseen humanoids.
+  Links: [Project](https://canonmimic.github.io/) · [Paper](https://arxiv.org/abs/2612.17317)
+
 - ⏳ 🧍 🧱 **[Learning Context-Aware Motion Priors for Humanoid Control](https://arxiv.org/abs/2608.03234)** `arXiv 2026.08` `humanoid control benchmarks` `WBC`
   Yunyang Mo et al..
   Learns context-motion compatibility from high-advantage rollouts and reweights motion-prior supervision for the current humanoid control task.
@@ -315,6 +330,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Sudarshan Harithas et al..
   Adapts whole-body reference motions online so humanoid trackers account for terrain changes and external forces rather than blindly following nominal clips.
   Links: [Paper](https://arxiv.org/abs/2610.07052)
+
+- ❌ 🤖 🧍 **[BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion](https://arxiv.org/abs/2612.16671)** `arXiv 2026.12` `full-size humanoid robot` `Motion-Imitation`
+  Yiwen Wang et al..
+  Fuses height-reference-invariant LiDAR maps and proprioception to traverse noisy, occluded terrain with one humanoid policy.
+  Links: [Paper](https://arxiv.org/abs/2612.16671)
 
 - ❌ 🤖 🧍 **[CLOT: Closed-Loop Global Motion Tracking for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2602.15060)** `arXiv 2026.02` `Unitree G1` `WBC-Tracking`
   arXiv 2026.02.
@@ -426,6 +446,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Builds a command-conditioned locomotion substrate first, then gates a multi-directional library of retargeted kicking skills on top.
   Links: [Paper](https://arxiv.org/abs/2609.38852)
 
+- ❌ 🤖 🧍 **[LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247)** `arXiv 2026.12` `humanoid robot` `Motion-Imitation`
+  Fan Yang et al..
+  Trains locomotion, obstacle navigation, and active gaze jointly in one policy with separate stability and navigation horizons.
+  Links: [Paper](https://arxiv.org/abs/2612.15247)
+
 - ❌ 🤖 🧍 **[MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions](https://arxiv.org/abs/2612.05191)** `arXiv 2026.12` `Unitree G1` `Motion-Imitation`
   Yuwei Gui et al..
   Coordinates streaming text- or music-conditioned motion generation with continuous whole-body tracking across segment and command boundaries.
@@ -485,6 +510,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Stephen McCrory et al..
   Scores reachable hand-contact regions with a learned post-impact CoP model so the humanoid can brace itself during standing and walking pushes.
   Links: [Paper](https://arxiv.org/abs/2610.00823)
+
+- ❌ 🤖 🧍 **[Reflexshield: force-estimated action blending for compliant humanoid control](https://arxiv.org/abs/2612.16264)** `arXiv 2026.12` `humanoid robot` `Motion-Imitation`
+  Cunwang Liu et al..
+  Adds a learned proprioceptive force-estimation layer that blends a frozen locomotion policy with compliant joint targets.
+  Links: [Paper](https://arxiv.org/abs/2612.16264)
 
 - ❌ 🤖 🧍 **[Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints](https://arxiv.org/abs/2611.18003)** `arXiv 2026.11` `Unitree G1 and two other humanoids` `Motion-Imitation`
   Sol Choi et al..
@@ -614,6 +644,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Uses pressure as a shared physical-grounding signal for RGB-pressure human motion capture and pressure-supervised humanoid imitation policies.
   Links: [Paper](https://arxiv.org/abs/2606.26741)
 
+- ❌ 🧍 🧱 **[Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies](https://arxiv.org/abs/2612.13867)** `arXiv 2026.12` `Unitree G1 in MuJoCo` `Motion-Imitation`
+  William Thibault et al..
+  Distills reference-free specialist trick policies into a proprioceptive generalist for chained skateboard maneuvers.
+  Links: [Paper](https://arxiv.org/abs/2612.13867)
+
 - ❌ 🧍 🧱 **[RAVEN: Reinforcement-Adaptive Visibility-Graph Planning for Robust Humanoid Navigation with Collision-Free MPC](https://arxiv.org/abs/2607.15701)** `arXiv 2026.07` `humanoid` `WBC`
   Ruochen Hou et al..
   Hierarchical planner uses RL to adapt visibility-graph geometry while a constrained MPC tracks collision-free humanoid navigation trajectories.
@@ -653,6 +688,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Yifan Xu et al..
   Steers a perceptive recovery motion prior at inference time toward scene- and task-specific stand-up trajectories.
   Links: [Paper](https://arxiv.org/abs/2610.30061)
+
+- ❌ 🧍 🧱 **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)** `arXiv 2026.12` `humanoid robot` `Motion-Imitation`
+  Tianyu Xiong et al..
+  Refines video-derived joint references by backpropagating closed-loop tracking dynamics while preserving the estimated root trajectory.
+  Links: [Paper](https://arxiv.org/abs/2612.16392)
 
 - ❌ 🧍 🧱 **[Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking](https://arxiv.org/abs/2611.27648)** `arXiv 2026.11` `Unitree G1` `Motion-Imitation`
   Xuzhe Dang et al..
@@ -800,7 +840,7 @@ Papers where official code could not be verified (345 entries). Status is one of
   Links: [Paper](https://arxiv.org/abs/2011.01387)
 
 
-## Whole-Body Control and Loco-Manipulation (68)
+## Whole-Body Control and Loco-Manipulation (70)
 
 - ⏳ 🤖 🧍 **[DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations](https://arxiv.org/abs/2609.34724)** `arXiv 2026.09` `Unitree G1 + Inspire dexterous hands` `Loco-Manipulation`
   Naichuan Sun et al..
@@ -816,6 +856,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Yiming Zeng et al..
   Converts egocentric video into humanoid actions and explicit hand-object affordances for VLA post-training without robot teleoperation data.
   Links: [Project](https://egoloaf.github.io/) · [Code](https://github.com/EgoLoAF/EgoLoAF-Official) · [Paper](https://arxiv.org/abs/2611.32260)
+
+- ⏳ 🤖 🧍 **[Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation](https://arxiv.org/abs/2612.16207)** `arXiv 2026.12` `Unitree G1` `Loco-Manipulation`
+  Tongye Xu et al..
+  Alternates outcome-checked exploration, closed-loop reference rehearsal, and DAgger distillation to grow an executable humanoid skill library.
+  Links: [Project](https://nangongyeee.github.io/Emelia/) · [Code](https://github.com/Nangongyeee/Emelia) · [Paper](https://arxiv.org/abs/2612.16207)
 
 - ⏳ 🤖 🧍 **[FetchMan: Learning Visual Humanoid Loco-Manipulation Policies from Simulated Experiences](https://arxiv.org/abs/2608.17027)** `arXiv 2026.08` `Unitree G1` `Loco-Manipulation`
   Omar Rayyan et al..
@@ -991,6 +1036,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Ilyass Taouil et al..
   LLM-guided evolutionary search discovers long-horizon contact-rich loco-manipulation motions without teleop or human retargeting.
   Links: [Paper](https://arxiv.org/abs/2606.06139)
+
+- ❌ 🤖 🧍 **[OnCue: Reusing a Humanoid Whole-Body Policy for Precision Manipulation](https://arxiv.org/abs/2612.16075)** `arXiv 2026.12` `physical humanoid robot` `Loco-Manipulation`
+  Keqi Zhu et al..
+  Reuses a frozen whole-body policy with an independent arm controller by compensating the base policy for commanded arm motion.
+  Links: [Paper](https://arxiv.org/abs/2612.16075)
 
 - ❌ 🤖 🧍 **[RoboReact: Agentic Skill Distillation from Generated Egocentric Videos for Generalizable Whole-Body Manipulation](https://arxiv.org/abs/2608.03387)** `arXiv 2026.08` `high-DoF humanoid` `Loco-Manipulation`
   Shuliang He et al..
@@ -1469,7 +1519,7 @@ Papers where official code could not be verified (345 entries). Status is one of
   Links: [Paper](https://arxiv.org/abs/2409.04639v1)
 
 
-## Datasets and Benchmarks (14)
+## Datasets and Benchmarks (15)
 
 - ⏳ 🤖 🧍 **[EgoHTR: Egocentric 4D Demonstrations of Human Terrain Traversal](https://arxiv.org/abs/2607.13472)** `arXiv 2026.07` `Unitree G1` `Dataset`
   Alex Brandes et al..
@@ -1495,6 +1545,11 @@ Papers where official code could not be verified (345 entries). Status is one of
   Jiaming Wang et al..
   Summarizes the REAL-I Challenge tasks, shared humanoid deployment setup, winning approaches, and lessons for training VLAs from a fixed demonstration budget.
   Links: [Paper](https://arxiv.org/abs/2609.13679)
+
+- ❌ 🤖 🧍 **[The Missing Data for Human-Interactive Physical Intelligence: Wearable-Free Human Real2Sim2Real](https://arxiv.org/abs/2612.14294)** `arXiv 2026.12` `physical humanoid robot` `Datasets-Benchmarks`
+  Sookwan Han et al..
+  Captures natural room-scale interaction without wearables and reconstructs people, objects, and viewpoints in a physics twin.
+  Links: [Paper](https://arxiv.org/abs/2612.14294)
 
 - ❌ 🤖 🧍 **[Traceable Human-to-Humanoid Sign Language Benchmarking](https://arxiv.org/abs/2609.33354)** `arXiv 2026.09` `humanoid signing` `Dataset`
   Ao Liu et al..
@@ -1657,7 +1712,17 @@ Papers where official code could not be verified (345 entries). Status is one of
   Links: [Paper](https://arxiv.org/abs/1901.08652)
 
 
-## Related Character Animation and Physics-Based Motion Generation (9)
+## Related Character Animation and Physics-Based Motion Generation (11)
+
+- ⏳ 🧍 🧱 **[From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel](https://arxiv.org/abs/2612.14151)** `arXiv 2026.12` `simulated humanoid on a self-balancing wheel` `Physics-Anim`
+  Aliasghar Arab et al..
+  Uses manual-derived safety predicates and staged residual authority to learn humanoid riding while retaining earlier certified skills.
+  Links: [Project](https://aliarb.github.io/humanoid-ride/) · [Paper](https://arxiv.org/abs/2612.14151)
+
+- ⏳ 🧍 🧱 **[SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking](https://arxiv.org/abs/2612.14127)** `AAAI 2027 / arXiv 2026.12` `simulated humanoid character` `Physics-Anim`
+  Yuhao Chen et al..
+  Uses one relative lookahead target to steer a frozen latent motion prior through commanded paths and speeds.
+  Links: [Project](https://yhc-1.github.io/SoLO/) · [Paper](https://arxiv.org/abs/2612.14127)
 
 - ❌ 🤖 🧍 **[BFMTrack: Latent Sequence Optimization for Physics-Based Motion Tracking with Behavioral Foundation Models](https://arxiv.org/abs/2606.25056)** `arXiv 2026.06` `humanoid / physics character` `Physics-Anim`
   Thomas Rupf et al..

@@ -3964,3 +3964,119 @@ ExBody2, ResMimic, OmniRetarget, HugWBC, MaskedMimic (NVIDIA), and several 2026 
   code_status: 🌐 Project Page
   one_line: Learns force-aware whole-body control from aligned VR motion and hand-force demonstrations without force sensors at deployment.
   why_it_matters: Transfers loaded contact-rich tasks from simulation to a G1 and improves a downstream cart-pushing/pulling controller.
+
+## Weekly additions — 2026-12-11
+
+- title: CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids
+  authors: Gaoxiang Zhao; Geng Chen; Lingjie Liu
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.17317
+  paper_url: https://arxiv.org/abs/2612.17317
+  project_url: https://canonmimic.github.io/
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [zero-shot, cross-embodiment, motion-tracking, differentiable-world-model, humanoid]
+  robot_platform: 16 unseen simulated humanoids
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ⏳ Code Coming Soon
+  one_line: Canonicalizes observations, actions, and body descriptions so a morphology-conditioned tracker can transfer to unseen humanoids.
+  why_it_matters: Separates interface conventions from dynamics and reports 94.4% zero-shot tracking success across 16 held-out humanoids; code and policy are announced as coming soon.
+
+- title: BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion
+  authors: Yiwen Wang; Sicen Li; Xikun Liu; Ruiqi Yu; Linqiang Zheng; Chao Li; Jun Wu; Qiuguo Zhu
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.16671
+  paper_url: https://arxiv.org/abs/2612.16671
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [humanoid-locomotion, LiDAR, terrain-perception, sim-to-real, height-map]
+  robot_platform: full-size humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Fuses height-reference-invariant LiDAR maps and proprioception to traverse noisy, occluded terrain with one humanoid policy.
+  why_it_matters: Addresses a practical perception mismatch that otherwise breaks simulated-terrain locomotion at deployment.
+
+- title: TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback
+  authors: Tianyu Xiong; Yi Lu; Qingrui Zhao; Xiao-Xiao Long; Qiu Shen; Xun Cao
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.16392
+  paper_url: https://arxiv.org/abs/2612.16392
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [video-to-humanoid, motion-refinement, differentiable-world-model, closed-loop-feedback]
+  robot_platform: humanoid robot
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Refines video-derived joint references by backpropagating closed-loop tracking dynamics while preserving the estimated root trajectory.
+  why_it_matters: Makes monocular-video motions more executable in one low-latency refinement pass without retraining the tracker.
+
+- title: Reflexshield: force-estimated action blending for compliant humanoid control
+  authors: Cunwang Liu; Zhixiang Liu
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.16264
+  paper_url: https://arxiv.org/abs/2612.16264
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [compliance, force-estimation, safety-layer, locomotion, humanoid]
+  robot_platform: humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Adds a learned proprioceptive force-estimation layer that blends a frozen locomotion policy with compliant joint targets.
+  why_it_matters: Provides protective arm yielding and lower-body softening without fine-tuning the nominal policy.
+
+- title: LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze
+  authors: Fan Yang; David Hoeller; Mitja Alge; Dylan Vogel; Julian Nubert; Nikita Rudin; Cesar Cadena; Marco Hutter
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.15247
+  paper_url: https://arxiv.org/abs/2612.15247
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [humanoid-navigation, locomotion, gaze-control, rough-terrain, depth-perception]
+  robot_platform: humanoid robot
+  uses_real_robot: true
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Trains locomotion, obstacle navigation, and active gaze jointly in one policy with separate stability and navigation horizons.
+  why_it_matters: Demonstrates a single deployed policy traversing stairs, detouring obstacles, and reaching distant terrain goals.
+
+- title: Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies
+  authors: William Thibault; William Melek; Katja Mombaur
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.13867
+  paper_url: https://arxiv.org/abs/2612.13867
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: Motion-Imitation
+  task_tags: [skateboarding, whole-body-control, contact-rich, distillation, Unitree-G1]
+  robot_platform: Unitree G1 in MuJoCo
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Distills reference-free specialist trick policies into a proprioceptive generalist for chained skateboard maneuvers.
+  why_it_matters: Targets long-horizon whole-body coordination with an unactuated articulated object and changing unilateral contacts.

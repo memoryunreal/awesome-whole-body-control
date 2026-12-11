@@ -2030,6 +2030,44 @@ Curated paper list (2022-2026, priority on 2024-2026). Code status verified via 
   one_line: Introduces a 24-hour, 54-scene HOSI dataset and a hierarchical diffusion generator for scene-scale motion and fine hand--object contact.
   why_it_matters: Directly bridges object transport, navigation, articulated full-body motion, and persistent contact in scene-grounded HOI synthesis.
 
+## Weekly additions — 2026-12-11
+
+- title: UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction
+  authors: Junyu Zhang; Sirui Xu; Margaret Kostyrko; Xiaohan Zhang; Shichen Liu; Kai Xu; Yu-Xiong Wang; Liangyan Gui; Gerard Pons-Moll; Yuxuan Xue
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.17239
+  paper_url: https://arxiv.org/abs/2612.17239
+  project_url: ""
+  code_url: ""
+  dataset_url: ""
+  category: HOI-Motion-Gen
+  task_tags: [human-object-interaction, physics-grounding, motion-tracking, contact-repair, dexterous-humanoid]
+  uses_real_robot: false
+  uses_humanoid: true
+  uses_simulation: true
+  code_status: ❌ No Code Found
+  one_line: Learns one shape-conditioned physics policy that repairs noisy HOI references and executes them with object-relative grasp targets.
+  why_it_matters: Connects captured, reconstructed, and generated HOI motion to physically plausible full-body interaction, including a Unitree G1 dexterous-hand setting.
+
+- title: EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation
+  authors: Bikram Boote; Ozgur Kara; Junho Kim; James M Rehg
+  year: 2026
+  venue: arXiv 2026.12
+  arxiv_id: 2612.15791
+  paper_url: https://arxiv.org/abs/2612.15791
+  project_url: ""
+  code_url: ""
+  dataset_url: EgoStage-Bench
+  category: HOI-Motion-Gen
+  task_tags: [egocentric-video, hand-motion-generation, scene-grounding, diffusion, human-object-interaction]
+  uses_real_robot: false
+  uses_humanoid: false
+  uses_simulation: false
+  code_status: ❌ No Code Found
+  one_line: Jointly generates egocentric interaction video and 3D bimanual hand trajectories using reconstructed-scene depth and semantics.
+  why_it_matters: Offers a scene-grounded HOI generation route that can produce interaction trajectories without prescribing future hand motion.
+
 ## Summary
 
 Total papers: 61. Verified (⭐ Code) repos: ~37. Project pages with no released code (🌐): ~10. Dataset-only releases (📦): 2. Coming soon (⏳): 1. No code found (❌): ~11.
